@@ -1,0 +1,27 @@
+body{
+  text-align: center;
+  align-items: center;
+  padding: 2px;
+  background-color: blanchedalmond;
+
+}
+
+#label{
+  background-color: hsl(271, 37%, 63%);
+  color: white;
+  font-family: verdana;
+  font-size: 1em;
+  border-radius: 5px;
+  border: black;
+
+}
+#resultElement{
+  background-color: rgb(173, 173, 214);
+  color: black;
+  border: 4px solid;
+  border-radius: 5px;
+  cursor: pointer;
+  
+}
+
+
